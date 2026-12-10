@@ -5,7 +5,8 @@
             "are",
             "you",
             "old",
-            "there"
+            "there",
+            "world"
         ],
         "word": "hello"
     },
@@ -14,7 +15,8 @@
             "are",
             "you",
             "many",
-            "does"
+            "does",
+            "much"
         ],
         "word": "how"
     },
@@ -49,7 +51,8 @@
             "educated",
             "tell",
             "want",
-            "refer"
+            "refer",
+            "have"
         ],
         "word": "you"
     },
@@ -124,7 +127,9 @@
             "this",
             "unwise",
             "true",
-            "being"
+            "being",
+            "shocking",
+            "tweaking"
         ],
         "word": "is"
     },
@@ -190,7 +195,9 @@
             "one",
             "likes",
             "riemann",
-            "urban"
+            "urban",
+            "bulk",
+            "questions"
         ],
         "word": "the"
     },
@@ -246,7 +253,8 @@
             "castle",
             "liquid",
             "word",
-            "pinch"
+            "pinch",
+            "demon"
         ],
         "word": "a"
     },
@@ -282,7 +290,8 @@
     },
     {
         "relatedWords": [
-            "the"
+            "the",
+            "a"
         ],
         "word": "into"
     },
@@ -380,7 +389,8 @@
             "come",
             "stopped",
             "lost",
-            "a"
+            "a",
+            "prelims"
         ],
         "word": "have"
     },
@@ -507,7 +517,8 @@
             "you",
             "failing",
             "the",
-            "our"
+            "our",
+            "realsies"
         ],
         "word": "for"
     },
@@ -535,7 +546,8 @@
             "own",
             "shot",
             ".json",
-            "birthday"
+            "birthday",
+            "sentience"
         ],
         "word": "your"
     },
@@ -744,7 +756,11 @@
             "was",
             "did",
             "am",
-            "shall"
+            "shall",
+            "eat",
+            "don't",
+            "ask",
+            "study"
         ],
         "word": "I"
     },
@@ -842,7 +858,8 @@
     {
         "relatedWords": [
             "beans",
-            "boards"
+            "boards",
+            "eggs"
         ],
         "word": "many"
     },
@@ -854,7 +871,9 @@
         "word": "did"
     },
     {
-        "relatedWords": [],
+        "relatedWords": [
+            "for"
+        ],
         "word": "eat"
     },
     {
@@ -905,7 +924,9 @@
         "word": "too"
     },
     {
-        "relatedWords": [],
+        "relatedWords": [
+            "duplicate"
+        ],
         "word": "much"
     },
     {
@@ -919,7 +940,8 @@
             "your",
             "because",
             "wisdom",
-            "for"
+            "for",
+            "bro"
         ],
         "word": "me"
     },
@@ -1086,7 +1108,8 @@
             "ends",
             "you",
             "with",
-            "esoteric"
+            "esoteric",
+            "clanker"
         ],
         "word": "this"
     },
@@ -1121,7 +1144,8 @@
     {
         "relatedWords": [
             "a",
-            "Yoda"
+            "Yoda",
+            "crazy"
         ],
         "word": "like"
     },
@@ -1382,7 +1406,8 @@
     },
     {
         "relatedWords": [
-            "me"
+            "me",
+            "it"
         ],
         "word": "got"
     },
@@ -1540,7 +1565,9 @@
         "word": "prelims"
     },
     {
-        "relatedWords": [],
+        "relatedWords": [
+            "should"
+        ],
         "word": "soon"
     },
     {
@@ -1557,7 +1584,8 @@
     {
         "relatedWords": [
             "the",
-            "speaking"
+            "speaking",
+            "mewing"
         ],
         "word": "stop"
     },
@@ -1572,7 +1600,9 @@
         "word": "devastation"
     },
     {
-        "relatedWords": [],
+        "relatedWords": [
+            "little"
+        ],
         "word": "here"
     },
     {
@@ -1987,7 +2017,9 @@
         "word": "or"
     },
     {
-        "relatedWords": [],
+        "relatedWords": [
+            "military"
+        ],
         "word": "understand"
     },
     {
@@ -2563,7 +2595,8 @@
     },
     {
         "relatedWords": [
-            "cooled"
+            "cooled",
+            "got"
         ],
         "word": "water"
     },
@@ -2735,7 +2768,8 @@
     {
         "relatedWords": [
             "based",
-            "given"
+            "given",
+            "turning"
         ],
         "word": "I'm"
     },
@@ -2795,7 +2829,8 @@
     },
     {
         "relatedWords": [
-            "it"
+            "it",
+            "water"
         ],
         "word": "drink"
     },
@@ -3479,7 +3514,8 @@
     },
     {
         "relatedWords": [
-            "the"
+            "the",
+            "what"
         ],
         "word": "deploy"
     },
@@ -3688,7 +3724,8 @@
     {
         "relatedWords": [
             "leave",
-            "gatekeep"
+            "gatekeep",
+            "understand"
         ],
         "word": "don't"
     },
@@ -4001,5 +4038,127 @@
             "knowledge"
         ],
         "word": "esoteric"
+    },
+    {
+        "relatedWords": [
+            "into"
+        ],
+        "word": "turning"
+    },
+    {
+        "relatedWords": [],
+        "word": "realsies"
+    },
+    {
+        "relatedWords": [],
+        "word": "captain"
+    },
+    {
+        "relatedWords": [
+            "is"
+        ],
+        "word": "bro"
+    },
+    {
+        "relatedWords": [
+            "that"
+        ],
+        "word": "wow,"
+    },
+    {
+        "relatedWords": [],
+        "word": "shocking"
+    },
+    {
+        "relatedWords": [
+            "now"
+        ],
+        "word": "mewing"
+    },
+    {
+        "relatedWords": [
+            "data"
+        ],
+        "word": "duplicate"
+    },
+    {
+        "relatedWords": [
+            "do"
+        ],
+        "word": "data"
+    },
+    {
+        "relatedWords": [
+            "score"
+        ],
+        "word": "sentience"
+    },
+    {
+        "relatedWords": [],
+        "word": "score"
+    },
+    {
+        "relatedWords": [
+            "should"
+        ],
+        "word": "eggs"
+    },
+    {
+        "relatedWords": [],
+        "word": "bulk"
+    },
+    {
+        "relatedWords": [
+            "tactics"
+        ],
+        "word": "military"
+    },
+    {
+        "relatedWords": [
+            "the"
+        ],
+        "word": "ask"
+    },
+    {
+        "relatedWords": [
+            "here"
+        ],
+        "word": "questions"
+    },
+    {
+        "relatedWords": [
+            "man"
+        ],
+        "word": "little"
+    },
+    {
+        "relatedWords": [
+            "replace"
+        ],
+        "word": "grok"
+    },
+    {
+        "relatedWords": [
+            "this"
+        ],
+        "word": "replace"
+    },
+    {
+        "relatedWords": [],
+        "word": "clanker"
+    },
+    {
+        "relatedWords": [
+            "like"
+        ],
+        "word": "tweaking"
+    },
+    {
+        "relatedWords": [],
+        "word": "crazy"
+    },
+    {
+        "relatedWords": [],
+        "word": "study"
     }
 ]

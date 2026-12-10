@@ -4,6 +4,7 @@
 #include <sstream>
 #include <bits/stdc++.h>
 #include <random>
+#include <algorithm>
 #include <nlohmann/json.hpp>
 
 struct RockoWord
@@ -85,11 +86,27 @@ int main()
             std::string wordToAdd;
             int randItem;
 
-            //if it is the start of a sentence it picks a random start
+            //if it is the start of a sentence it picks a random word in the input and starts with one of it's relatedWords
             if (i == 0)
             {
-                randItem = distrib(gen) % rockoData.size();
-                wordToAdd = rockoData[randItem].word;
+                if (userInputArray.size() > 0){
+                    randItem = distrib(gen) % userInputArray.size();
+                    auto it = std::find_if(rockoData.begin(), rockoData.end(), [&](const RockoWord& word){return word.word == userInputArray[randItem];});
+                    RockoWord wordPool = *it;
+
+                    if (wordPool.relatedWords.size() > 0){
+                        int randItem2 = distrib(gen) % wordPool.relatedWords.size();
+                        wordToAdd = wordPool.relatedWords[randItem2];
+                    }
+                    else {
+                        randItem = distrib(gen) % rockoData.size();
+                        wordToAdd = rockoData[randItem].word;
+                    }
+                }
+                else {
+                    randItem = distrib(gen) % rockoData.size();
+                    wordToAdd = rockoData[randItem].word;
+                }
             }
             else //otherwise the answer is influenced by relatedWords
             {
@@ -128,7 +145,6 @@ int main()
             }
 
             //add word to response
-            //rockoResponse.append(" " + wordToAdd);
             rockoResponse = wordToAdd + " " + rockoResponse;
             lastWord = wordToAdd;
         }

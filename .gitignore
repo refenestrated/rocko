@@ -1,6 +1,7 @@
 build-linux-debug/
 build-linux-release/
 build-windows-release/
+releases/
 *.o
 *.out
 *.exe
