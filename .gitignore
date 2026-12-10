@@ -1,4 +1,6 @@
-build/
+build-linux-debug/
+build-linux-release/
+build-windows-release/
 *.o
 *.out
 *.exe

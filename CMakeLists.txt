@@ -2,9 +2,7 @@ cmake_minimum_required(VERSION 3.10)
 
 project(rocko)
 
-find_package(nlohmann_json REQUIRED)
-
 add_executable(rocko main.cpp)
-target_link_libraries(rocko PRIVATE nlohmann_json::nlohmann_json)
+target_include_directories(rocko PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/vendored")
 
 install(TARGETS rocko RUNTIME DESTINATION bin)

@@ -4,7 +4,8 @@
             "how",
             "are",
             "you",
-            "old"
+            "old",
+            "there"
         ],
         "word": "hello"
     },
@@ -122,7 +123,8 @@
             "that",
             "this",
             "unwise",
-            "true"
+            "true",
+            "being"
         ],
         "word": "is"
     },
@@ -139,7 +141,8 @@
     {
         "relatedWords": [
             "told",
-            "is"
+            "is",
+            "am"
         ],
         "word": "who"
     },
@@ -185,7 +188,9 @@
             "front",
             "stores",
             "one",
-            "likes"
+            "likes",
+            "riemann",
+            "urban"
         ],
         "word": "the"
     },
@@ -311,7 +316,8 @@
     },
     {
         "relatedWords": [
-            "years"
+            "years",
+            "million"
         ],
         "word": "seven"
     },
@@ -977,7 +983,8 @@
     {
         "relatedWords": [
             "a",
-            "Gandalf"
+            "Gandalf",
+            "I"
         ],
         "word": "am"
     },
@@ -993,7 +1000,8 @@
     },
     {
         "relatedWords": [
-            "fleas"
+            "fleas",
+            "would"
         ],
         "word": "billion"
     },
@@ -1077,7 +1085,8 @@
             "concerns",
             "ends",
             "you",
-            "with"
+            "with",
+            "esoteric"
         ],
         "word": "this"
     },
@@ -1195,7 +1204,8 @@
             "banana",
             "I",
             "have",
-            "turn"
+            "turn",
+            "use"
         ],
         "word": "should"
     },
@@ -2965,7 +2975,8 @@
     },
     {
         "relatedWords": [
-            "this"
+            "this",
+            "some"
         ],
         "word": "use"
     },
@@ -3049,7 +3060,8 @@
     },
     {
         "relatedWords": [
-            "your"
+            "your",
+            "engineered"
         ],
         "word": "reverse"
     },
@@ -3675,7 +3687,8 @@
     },
     {
         "relatedWords": [
-            "leave"
+            "leave",
+            "gatekeep"
         ],
         "word": "don't"
     },
@@ -3876,5 +3889,117 @@
             "to"
         ],
         "word": "refer"
+    },
+    {
+        "relatedWords": [
+            "up"
+        ],
+        "word": "what's"
+    },
+    {
+        "relatedWords": [
+            "seven"
+        ],
+        "word": "forty"
+    },
+    {
+        "relatedWords": [
+            "troop"
+        ],
+        "word": "million"
+    },
+    {
+        "relatedWords": [
+            "approach"
+        ],
+        "word": "troop"
+    },
+    {
+        "relatedWords": [
+            "punctuation"
+        ],
+        "word": "some"
+    },
+    {
+        "relatedWords": [],
+        "word": "punctuation"
+    },
+    {
+        "relatedWords": [],
+        "word": "\u001b"
+    },
+    {
+        "relatedWords": [],
+        "word": "q"
+    },
+    {
+        "relatedWords": [],
+        "word": "quit"
+    },
+    {
+        "relatedWords": [],
+        "word": "wdym"
+    },
+    {
+        "relatedWords": [
+            "reverse"
+        ],
+        "word": "being"
+    },
+    {
+        "relatedWords": [],
+        "word": "engineered"
+    },
+    {
+        "relatedWords": [
+            "stuff"
+        ],
+        "word": "tuff"
+    },
+    {
+        "relatedWords": [
+            "man"
+        ],
+        "word": "stuff"
+    },
+    {
+        "relatedWords": [
+            "the"
+        ],
+        "word": "solve"
+    },
+    {
+        "relatedWords": [
+            "hypothesis"
+        ],
+        "word": "riemann"
+    },
+    {
+        "relatedWords": [],
+        "word": "hypothesis"
+    },
+    {
+        "relatedWords": [
+            "stuff"
+        ],
+        "word": "deep"
+    },
+    {
+        "relatedWords": [
+            "billion"
+        ],
+        "word": "urban"
+    },
+    {
+        "relatedWords": [
+            "this"
+        ],
+        "word": "gatekeep"
+    },
+    {
+        "relatedWords": [
+            "knowledge"
+        ],
+        "word": "esoteric"
     }
 ]

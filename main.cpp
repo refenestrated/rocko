@@ -22,6 +22,10 @@ int main()
     std::random_device rd;
     std::mt19937 gen(rd());
     std::uniform_int_distribution<> distrib(0, 1000000);
+    //for punctuation
+    std::bernoulli_distribution questionChance(0.03);
+    std::bernoulli_distribution exclamationChance(0.03);
+    std::bernoulli_distribution commaChance(0.06);
 
     //initialise rocko data
     std::vector<RockoWord> rockoData;
@@ -75,7 +79,7 @@ int main()
         }
 
         std::string lastWord { "" };
-        int maxResponseLength = (distrib(gen) % 10) + 3; // Max 8 words in the response
+        int maxResponseLength = (distrib(gen) % 10) + 7; // Max 12 words in the response
         for (int i = 0; i < maxResponseLength; i++)
         {
             std::string wordToAdd;
@@ -110,6 +114,17 @@ int main()
                     randItem = distrib(gen) % likelyWords.size();
                     wordToAdd = likelyWords[randItem].word;
                 }
+
+                //maybe add punctuation
+                if (questionChance(gen)){
+                    wordToAdd.push_back('?');
+                }
+                else if (questionChance(gen)){
+                    wordToAdd.push_back('!');
+                }
+                else if (commaChance(gen)){
+                    wordToAdd.push_back(',');
+                }
             }
 
             //add word to response
@@ -118,7 +133,8 @@ int main()
             lastWord = wordToAdd;
         }
 
-        std::cout << "Rocko: " << rockoResponse << std::endl;
+        rockoResponse.pop_back();
+        std::cout << "Rocko: " << rockoResponse << "." << std::endl;
     }
 
     saveRockoData(rockoData, filename);
